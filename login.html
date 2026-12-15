@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | OBRES AI</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<header class="navbar">
+    <a href="index.html" class="logo">OBRES<span>AI</span></a>
+</header>
+<main>
+    <section class="auth-section standalone-auth">
+        <div class="auth-card">
+            <aside class="auth-brand">
+                <a href="index.html" class="logo">OBRES<span>AI</span></a>
+                <div><span class="eyebrow">MEMBER ACCESS</span><h2>Welcome back.</h2><p>Sign in to your OBRES AI account.</p></div>
+            </aside>
+            <div class="auth-panel">
+                <form class="auth-form active" id="loginForm">
+                    <div class="auth-heading"><h2>Login</h2><p>Sign in to continue.</p></div>
+                    <label>Email<input type="email" name="email" placeholder="you@example.com" required autocomplete="email"></label>
+                    <label>Password<input type="password" name="password" placeholder="Enter your password" required autocomplete="current-password"></label>
+                    <div class="auth-options"><label class="check-option"><input type="checkbox"><span>Remember me</span></label><a href="#" id="forgotPassword">Forgot password?</a></div>
+                    <button type="submit" class="auth-submit">Login to Account</button>
+                    <p class="auth-switch">No account? <a href="register.html">Create one</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
